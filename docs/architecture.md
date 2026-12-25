@@ -8,7 +8,7 @@ Version 1.0 · 2026-10-27. Normative. Read with `design.md` (rules) and `art/sty
 |---|---|
 | Language | TypeScript (strict), ES modules |
 | Bundler / dev | Vite 8 (`base: './'`) |
-| 3D | `three` (^0.186) |
+| 3D | `three` (^0.187) |
 | Post | `postprocessing` (^6.39) |
 | Fonts | `@fontsource/cinzel` (600, 700), `@fontsource/inter` (400, 600, 800) |
 | Tests | Vitest 5, `environment: 'node'` |
